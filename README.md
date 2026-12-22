@@ -3,6 +3,10 @@
 ![Financial Document RAG Assistant](Sample.png)
 
 A Retrieval-Augmented Generation (RAG) system developed for high-precision querying of financial and regulatory documents. The system utilizes the Google Gemini 3 API for both semantic embeddings and language generation, indexed within a FAISS vector store.
+<p align="center"><img src="docs/images/pipeline-animation.gif" alt="Animated walkthrough of the pipeline" width="900"></p>
+
+*How PDFs are ingested into FAISS and how a question becomes a sourced answer. Interactive version with a timeline: [`docs/pipeline-animation.html`](docs/pipeline-animation.html) (download and open it).*
+
 
 ## Architecture
 
